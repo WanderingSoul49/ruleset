@@ -94,3 +94,6 @@ DOMAIN,rousi.zip
 # DOMAIN-SUFFIX,m-team.io
 # DOMAIN-SUFFIX,manfuz.co
 # DOMAIN-SUFFIX,halomt.com
+
+# Orca
+DOMAIN-SUFFIX,onorca.dev
