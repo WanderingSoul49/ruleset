@@ -32,3 +32,6 @@ payload:
   - "DOMAIN-SUFFIX,x.com"
   - "DOMAIN-SUFFIX,x.ai"
   - "DOMAIN-SUFFIX,grok.com"
+
+  # Fashn
+  - "DOMAIN-SUFFIX,fashn.ai"
