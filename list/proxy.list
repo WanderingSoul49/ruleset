@@ -95,3 +95,6 @@ DOMAIN,rousi.zip
 
 # Orca
 DOMAIN-SUFFIX,onorca.dev
+
+# Translate
+DOMAIN-SUFFIX,deeplx.org
